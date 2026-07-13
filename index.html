@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宋史演义 · 知识库</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <h1><a href="index.html">宋史演义 · 知识库</a></h1>
+            <nav>
+                <a href="index.html">首页</a>
+                <a href="timeline.html">时间线</a>
+                <a href="entities.html">实体索引</a>
+                <a href="chapters.html">章节目录</a>
+                <a href="map.html">关系图谱</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <h2>宋史演义知识库</h2>
+            <p>基于蔡东藩《宋史演义》构建的交互式知识图谱，<br>以 AI 辅助实体标注，呈现两宋三百二十年兴衰全景</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">100</div>
+                    <div class="stat-label">章回</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">55万+</div>
+                    <div class="stat-label">字</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">人物</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">44</div>
+                    <div class="stat-label">重大事件</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">320年</div>
+                    <div class="stat-label">历史跨度</div>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2 style="color: var(--gold); margin-bottom: 1rem;">探索宋史演义</h2>
+            
+            <div class="search-box">
+                <input type="text" id="global-search" placeholder="搜索人物、地名、事件...（如：岳飞、陈桥兵变、襄阳）">
+            </div>
+            
+            <div class="card-grid">
+                <div class="card">
+                    <h3>📖 章节目录</h3>
+                    <p>一百回完整目录，从"香孩儿出世"到"三烈难违天意"，逐章阅读。</p>
+                    <a href="chapters.html">浏览全部章节 →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>⏳ 交互式时间线</h3>
+                    <p>从赵匡胤出生到厓山海战，44个关键历史节点，可视化呈现两宋兴衰。</p>
+                    <a href="timeline.html">查看时间线 →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>🏷️ 实体索引</h3>
+                    <p>人物、地名、事件、官职、制度等200+实体的完整索引与交叉引用。</p>
+                    <a href="entities.html">浏览实体 →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>🕸️ 人物关系图</h3>
+                    <p>宋代帝王、文臣武将、后妃、奸臣之间的关系网络可视化。</p>
+                    <a href="map.html">查看关系图 →</a>
+                </div>
+            </div>
+        </section>
+        
+        <section style="margin-top: 3rem;">
+            <h2 style="color: var(--gold); margin-bottom: 1rem;">历史时期</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>🏛️ 北宋初期</h3>
+                    <p>960-997 · 太祖太宗</p>
+                    <p style="color: var(--text-secondary);">陈桥兵变 · 统一中原 · 杯酒释兵权</p>
+                </div>
+                <div class="card">
+                    <h3>☮️ 北宋中期</h3>
+                    <p>997-1063 · 真宗仁宗</p>
+                    <p style="color: var(--text-secondary);">澶渊之盟 · 庆历新政 · 包拯</p>
+                </div>
+                <div class="card">
+                    <h3>⚔️ 北宋后期</h3>
+                    <p>1063-1127 · 神宗至钦宗</p>
+                    <p style="color: var(--text-secondary);">王安石变法 · 靖康之变</p>
+                </div>
+                <div class="card">
+                    <h3>🏹 南宋前期</h3>
+                    <p>1127-1189 · 高宗孝宗</p>
+                    <p style="color: var(--text-secondary);">岳飞北伐 · 绍兴和议 · 采石之战</p>
+                </div>
+                <div class="card">
+                    <h3>📉 南宋中期</h3>
+                    <p>1189-1264 · 光宗宁宗理宗</p>
+                    <p style="color: var(--text-secondary);">开禧北伐 · 史弥远专权 · 端平入洛</p>
+                </div>
+                <div class="card">
+                    <h3>🏚️ 南宋末期</h3>
+                    <p>1264-1279 · 度宗至末帝</p>
+                    <p style="color: var(--text-secondary);">襄阳之战 · 临安陷落 · 厓山海战</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>宋史演义知识库 (Songshi-KB) · 基于蔡东藩《宋史演义》构建 · 采用 CC BY-NC-SA 4.0 协议</p>
+        <p>项目架构参考 <a href="https://github.com/baojie/shiji-kb" style="color: var(--accent);">shiji-kb</a></p>
+    </footer>
+    
+    <script>
+        // 全局搜索
+        document.getElementById('global-search').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                const query = e.target.value.trim();
+                if (query) {
+                    window.location.href = `entities.html?q=${encodeURIComponent(query)}`;
+                }
+            }
+        });
+    </script>
+</body>
+</html>

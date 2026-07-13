@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>百科 - 宋史演义知识库</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .wiki-hero {
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-bottom: 2rem;
+        }
+        .wiki-hero h2 {
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+        .wiki-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .wiki-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.2s;
+        }
+        .wiki-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+        .wiki-card h3 {
+            color: var(--gold);
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+        }
+        .wiki-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        .wiki-card .wiki-tags {
+            margin-top: 0.75rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+        .wiki-card .wiki-tag {
+            font-size: 0.75rem;
+            padding: 0.15rem 0.5rem;
+            border-radius: 10px;
+            background: rgba(233, 69, 96, 0.15);
+            color: var(--accent);
+        }
+        .wiki-section {
+            margin: 2.5rem 0;
+        }
+        .wiki-section h2 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <h1><a href="../index.html">宋史演义 · 知识库</a></h1>
+            <nav>
+                <a href="../index.html">首页</a>
+                <a href="../timeline.html">时间线</a>
+                <a href="../entities.html">实体索引</a>
+                <a href="../chapters.html">章节目录</a>
+                <a href="../map.html">关系图谱</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="wiki-hero">
+            <h2>百科</h2>
+            <p style="color: var(--text-secondary);">宋史演义核心人物、事件、制度的详细百科条目</p>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" id="wiki-search" placeholder="搜索百科条目...（如：赵匡胤、澶渊之盟、王安石变法）">
+        </div>
+        
+        <!-- 帝王 -->
+        <div class="wiki-section">
+            <h2>帝王</h2>
+            <div class="wiki-grid">
+                <div class="wiki-card">
+                    <h3>赵匡胤（宋太祖）</h3>
+                    <p>北宋开国皇帝，927年出生于洛阳夹马营。960年发动陈桥兵变，黄袍加身，建立宋朝。在位期间杯酒释兵权，统一中原。976年驾崩，烛影斧声疑案。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">香孩儿</span>
+                        <span class="wiki-tag">陈桥兵变</span>
+                        <span class="wiki-tag">杯酒释兵权</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>赵光义（宋太宗）</h3>
+                    <p>太祖之弟，976年即位。继续统一事业，灭北汉。979年高梁河之战大败。在位期间加强中央集权，扩大科举取士。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">烛影斧声</span>
+                        <span class="wiki-tag">高梁河之战</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>赵恒（宋真宗）</h3>
+                    <p>太宗之子，997年即位。1004年辽军南侵，在寇准力劝下御驾亲征，签订澶渊之盟。晚年迷信道教，挥霍无度。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">澶渊之盟</span>
+                        <span class="wiki-tag">寇准</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>赵祯（宋仁宗）</h3>
+                    <p>真宗之子，1022年即位，在位42年，是北宋在位最长的皇帝。以仁德著称，涌现包拯、范仲淹、欧阳修等名臣。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">包拯</span>
+                        <span class="wiki-tag">庆历新政</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>赵顼（宋神宗）</h3>
+                    <p>英宗之子，1067年即位。锐意改革，支持王安石变法。在位期间国势强盛，但变法引发激烈党争。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">王安石变法</span>
+                        <span class="wiki-tag">新旧党争</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>赵佶（宋徽宗）</h3>
+                    <p>神宗之子，1100年即位。艺术天才，书法创瘦金体。但重用蔡京等奸臣，穷奢极欲。1127年靖康之变被金人掳走，死于五国城。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">蔡京</span>
+                        <span class="wiki-tag">靖康之变</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>赵构（宋高宗）</h3>
+                    <p>徽宗之子，1127年在南京应天府即位，建立南宋。初期任用岳飞等抗金，后与秦桧合谋杀害岳飞，签订绍兴和议。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">岳飞</span>
+                        <span class="wiki-tag">秦桧</span>
+                        <span class="wiki-tag">绍兴和议</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>赵昚（宋孝宗）</h3>
+                    <p>太祖七世孙，高宗养子，1162年即位。为岳飞平反，起用主战派，发动隆兴北伐。是南宋最有作为的皇帝。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">隆兴北伐</span>
+                        <span class="wiki-tag">朱熹</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 文臣武将 -->
+        <div class="wiki-section">
+            <h2>文臣武将</h2>
+            <div class="wiki-grid">
+                <div class="wiki-card">
+                    <h3>赵普</h3>
+                    <p>北宋开国功臣，赵匡胤首席谋士。策划陈桥兵变，提出杯酒释兵权之策。三度为相，以"半部论语治天下"著称。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">陈桥兵变</span>
+                        <span class="wiki-tag">杯酒释兵权</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>寇准</h3>
+                    <p>北宋名相。1004年辽军南侵，力劝真宗御驾亲征，促成澶渊之盟。性格刚直，后遭贬谪。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">澶渊之盟</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>包拯</h3>
+                    <p>北宋名臣，以铁面无私著称。曾任开封府尹，断案如神，不畏权贵。后世称"包青天""包阎罗"。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">开封府</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>王安石</h3>
+                    <p>北宋政治家、文学家。神宗时主持变法，推行青苗法、募役法、市易法等。引发新旧党争，两度罢相。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">熙宁变法</span>
+                        <span class="wiki-tag">新旧党争</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>苏轼（苏东坡）</h3>
+                    <p>北宋文豪，诗词书画俱绝。因反对王安石变法被贬，一生仕途坎坷。留下《赤壁赋》《水调歌头》等千古名篇。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">乌台诗案</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>杨业</h3>
+                    <p>北宋名将，号称"杨无敌"。原为北汉将领，后归宋。986年雍熙北伐中，因潘美、王侁失约，战死于陈家谷口。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">李陵碑</span>
+                        <span class="wiki-tag">杨家将</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>岳飞</h3>
+                    <p>南宋抗金名将，岳家军统帅。1140年北伐，郾城大捷，直逼汴京。被秦桧以"莫须有"罪名杀害于风波亭。谥号武穆，追封鄂王。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">郾城大捷</span>
+                        <span class="wiki-tag">风波亭</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>韩世忠</h3>
+                    <p>南宋中兴四将之一。1130年黄天荡之战大败金兀朮。与妻子梁红玉共同抗金，擂鼓战金山。晚年闭门谢客，不问政事。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">黄天荡</span>
+                        <span class="wiki-tag">梁红玉</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>文天祥</h3>
+                    <p>南宋末年丞相、民族英雄。1278年被俘，元朝劝降不屈。留下"人生自古谁无死，留取丹心照汗青"千古绝唱。1283年就义于大都。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">零丁洋</span>
+                        <span class="wiki-tag">正气歌</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>陆秀夫</h3>
+                    <p>南宋末代丞相。1279年厓山海战失败后，背负幼帝赵昺跳海殉国。南宋灭亡。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">厓山海战</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>张世杰</h3>
+                    <p>南宋末年名将。厓山海战中率舰队与元军决战，战败后遇飓风溺亡。与文天祥、陆秀夫并称"宋末三杰"。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">厓山海战</span>
+                        <span class="wiki-tag">宋末三杰</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>孟珙</h3>
+                    <p>南宋后期名将，孟宗政之子。1234年与蒙古联合灭金，后主持京湖防线，抵御蒙古入侵。被誉为"机动防御大师"。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">灭金</span>
+                        <span class="wiki-tag">京湖防线</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 奸臣 -->
+        <div class="wiki-section">
+            <h2>奸臣</h2>
+            <div class="wiki-grid">
+                <div class="wiki-card">
+                    <h3>蔡京</h3>
+                    <p>北宋末年权相，"六贼"之首。徽宗时四度拜相，推行花石纲，搜刮民财。靖康之变后被流放，死于途中。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">六贼</span>
+                        <span class="wiki-tag">花石纲</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>秦桧</h3>
+                    <p>南宋初年宰相。从金国逃归后主张议和，以"莫须有"罪名陷害岳飞。死后被追夺王爵，改谥"缪丑"。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">岳飞</span>
+                        <span class="wiki-tag">绍兴和议</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>贾似道</h3>
+                    <p>南宋末年权相。隐瞒军情，谎报战功。襄阳被围五年不救。1275年丁家洲大败后被贬，在流放途中被监押官郑虎臣杀死。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">襄阳之战</span>
+                        <span class="wiki-tag">丁家洲</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>韩侂胄</h3>
+                    <p>南宋宁宗时权臣。追封岳飞、追夺秦桧官爵。1206年发动开禧北伐，大败。后被史弥远等人密谋杀害，首级送金求和。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">开禧北伐</span>
+                        <span class="wiki-tag">嘉定和议</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 重大事件 -->
+        <div class="wiki-section">
+            <h2>重大事件</h2>
+            <div class="wiki-grid">
+                <div class="wiki-card">
+                    <h3>陈桥兵变</h3>
+                    <p>960年正月初三，赵匡胤在陈桥驿发动兵变，部下以黄袍加身，拥立为帝。随即回师开封，逼迫周恭帝禅位，建立宋朝。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">960年</span>
+                        <span class="wiki-tag">黄袍加身</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>澶渊之盟</h3>
+                    <p>1004年，辽萧太后与辽圣宗率大军南侵。宋真宗在寇准力劝下御驾亲征，双方在澶州对峙。最终签订和约，宋每年向辽输银十万两、绢二十万匹，换得百年和平。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">1004年</span>
+                        <span class="wiki-tag">宋辽</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>王安石变法</h3>
+                    <p>1069年，宋神宗任命王安石为参知政事，推行新法。包括青苗法、募役法、方田均税法、市易法、保甲法等。因触犯既得利益者，引发新旧党争，最终失败。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">1069年</span>
+                        <span class="wiki-tag">熙宁变法</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>靖康之变</h3>
+                    <p>1127年，金军攻破汴京，俘虏宋徽宗、宋钦宗及宗室后妃数千人北去。北宋灭亡。史称"靖康之耻"。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">1127年</span>
+                        <span class="wiki-tag">北宋灭亡</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>岳飞北伐</h3>
+                    <p>1140年，岳飞率岳家军北伐，先后收复颍昌、郑州、洛阳，在郾城大破金兀朮拐子马。直逼汴京时，被宋高宗十二道金牌召回，次年遇害。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">1140年</span>
+                        <span class="wiki-tag">郾城大捷</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>采石之战</h3>
+                    <p>1161年，金主完颜亮率大军南侵。宋将虞允文在采石矶以一万八千兵力大破金军，完颜亮被部下所杀。此役保住了南宋半壁江山。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">1161年</span>
+                        <span class="wiki-tag">虞允文</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>襄阳之战</h3>
+                    <p>1267-1273年，元军围攻襄阳、樊城长达六年。宋将吕文焕坚守不降。1273年樊城先破，襄阳粮尽援绝，吕文焕被迫出降。此战是南宋灭亡的关键转折点。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">1267-1273</span>
+                        <span class="wiki-tag">吕文焕</span>
+                    </div>
+                </div>
+                <div class="wiki-card">
+                    <h3>厓山海战</h3>
+                    <p>1279年，宋元两军在广东厓山展开最后决战。宋军战败，陆秀夫背负幼帝赵昺跳海，南宋灭亡。十万军民蹈海殉国。</p>
+                    <div class="wiki-tags">
+                        <span class="wiki-tag">1279年</span>
+                        <span class="wiki-tag">南宋灭亡</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>宋史演义知识库 (Songshi-KB) · 基于蔡东藩《宋史演义》构建 · 采用 CC BY-NC-SA 4.0 协议</p>
+    </footer>
+    
+    <script>
+        document.getElementById('wiki-search').addEventListener('input', (e) => {
+            const query = e.target.value.trim().toLowerCase();
+            document.querySelectorAll('.wiki-card').forEach(card => {
+                const text = card.textContent.toLowerCase();
+                card.style.display = (query === '' || text.includes(query)) ? 'block' : 'none';
+            });
+            document.querySelectorAll('.wiki-section').forEach(section => {
+                const visible = section.querySelectorAll('.wiki-card[style*="block"], .wiki-card:not([style])').length > 0;
+                section.style.display = query === '' || visible ? 'block' : 'none';
+            });
+        });
+    </script>
+</body>
+</html>

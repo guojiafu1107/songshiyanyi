@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人物关系图 - 宋史演义知识库</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .map-container {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0;
+            min-height: 500px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .map-container svg {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .relation-group {
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+        
+        .relation-group h3 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+        
+        .relation-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .relation-table th, .relation-table td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .relation-table th {
+            color: var(--accent);
+            font-size: 0.9rem;
+        }
+        
+        .relation-table td {
+            font-size: 0.9rem;
+        }
+        
+        .tag {
+            display: inline-block;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            margin-right: 0.3rem;
+        }
+        
+        .tag.king { background: rgba(255, 107, 107, 0.2); color: #ff6b6b; }
+        .tag.general { background: rgba(81, 207, 102, 0.2); color: #51cf66; }
+        .tag.minister { background: rgba(116, 192, 252, 0.2); color: #74c0fc; }
+        .tag.traitor { background: rgba(218, 119, 242, 0.2); color: #da77f2; }
+        .tag.lady { background: rgba(255, 212, 59, 0.2); color: #ffd43b; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <h1><a href="index.html">宋史演义 · 知识库</a></h1>
+            <nav>
+                <a href="index.html">首页</a>
+                <a href="timeline.html">时间线</a>
+                <a href="entities.html">实体索引</a>
+                <a href="chapters.html">章节目录</a>
+                <a href="map.html">关系图谱</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="chapter-header">
+            <h2>🕸️ 人物关系图谱</h2>
+            <p style="color: var(--text-secondary);">宋代帝王、文臣武将、后妃、奸臣之间的关系网络</p>
+        </div>
+        
+        <!-- 北宋帝王传承 -->
+        <div class="relation-group">
+            <h3>👑 北宋帝王传承（960-1127）</h3>
+            <table class="relation-table">
+                <thead>
+                    <tr><th>庙号</th><th>姓名</th><th>在位</th><th>关系</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td><span class="tag king">太祖</span></td><td>赵匡胤</td><td>960-976</td><td>开国皇帝</td></tr>
+                    <tr><td><span class="tag king">太宗</span></td><td>赵光义</td><td>976-997</td><td>太祖之弟</td></tr>
+                    <tr><td><span class="tag king">真宗</span></td><td>赵恒</td><td>997-1022</td><td>太宗之子</td></tr>
+                    <tr><td><span class="tag king">仁宗</span></td><td>赵祯</td><td>1022-1063</td><td>真宗之子</td></tr>
+                    <tr><td><span class="tag king">英宗</span></td><td>赵曙</td><td>1063-1067</td><td>仁宗养子</td></tr>
+                    <tr><td><span class="tag king">神宗</span></td><td>赵顼</td><td>1067-1085</td><td>英宗之子</td></tr>
+                    <tr><td><span class="tag king">哲宗</span></td><td>赵煦</td><td>1085-1100</td><td>神宗之子</td></tr>
+                    <tr><td><span class="tag king">徽宗</span></td><td>赵佶</td><td>1100-1126</td><td>哲宗之弟</td></tr>
+                    <tr><td><span class="tag king">钦宗</span></td><td>赵桓</td><td>1126-1127</td><td>徽宗之子</td></tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- 南宋帝王传承 -->
+        <div class="relation-group">
+            <h3>👑 南宋帝王传承（1127-1279）</h3>
+            <table class="relation-table">
+                <thead>
+                    <tr><th>庙号</th><th>姓名</th><th>在位</th><th>关系</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td><span class="tag king">高宗</span></td><td>赵构</td><td>1127-1162</td><td>徽宗之子，钦宗之弟</td></tr>
+                    <tr><td><span class="tag king">孝宗</span></td><td>赵昚</td><td>1162-1189</td><td>太祖七世孙，高宗养子</td></tr>
+                    <tr><td><span class="tag king">光宗</span></td><td>赵惇</td><td>1189-1194</td><td>孝宗之子</td></tr>
+                    <tr><td><span class="tag king">宁宗</span></td><td>赵扩</td><td>1194-1224</td><td>光宗之子</td></tr>
+                    <tr><td><span class="tag king">理宗</span></td><td>赵昀</td><td>1224-1264</td><td>太祖十世孙</td></tr>
+                    <tr><td><span class="tag king">度宗</span></td><td>赵禥</td><td>1264-1274</td><td>理宗之侄</td></tr>
+                    <tr><td><span class="tag king">恭帝</span></td><td>赵㬎</td><td>1274-1276</td><td>度宗之子</td></tr>
+                    <tr><td><span class="tag king">端宗</span></td><td>赵昰</td><td>1276-1278</td><td>度宗之子，恭帝之弟</td></tr>
+                    <tr><td><span class="tag king">末帝</span></td><td>赵昺</td><td>1278-1279</td><td>度宗之子，端宗之弟</td></tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- 重要人物关系 -->
+        <div class="relation-group">
+            <h3>🔗 重要人物关系</h3>
+            <table class="relation-table">
+                <thead>
+                    <tr><th>人物A</th><th>关系</th><th>人物B</th><th>说明</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td><span class="tag king">赵匡胤</span></td><td>君臣</td><td><span class="tag minister">赵普</span></td><td>首席谋士，杯酒释兵权主谋</td></tr>
+                    <tr><td><span class="tag king">宋真宗</span></td><td>君臣</td><td><span class="tag minister">寇准</span></td><td>力主御驾亲征，促成澶渊之盟</td></tr>
+                    <tr><td><span class="tag king">宋仁宗</span></td><td>君臣</td><td><span class="tag minister">包拯</span></td><td>开封府尹，铁面无私</td></tr>
+                    <tr><td><span class="tag king">宋神宗</span></td><td>君臣</td><td><span class="tag minister">王安石</span></td><td>熙宁变法主导者</td></tr>
+                    <tr><td><span class="tag king">宋神宗</span></td><td>政敌</td><td><span class="tag minister">司马光</span></td><td>反对变法，主编《资治通鉴》</td></tr>
+                    <tr><td><span class="tag king">宋徽宗</span></td><td>君臣</td><td><span class="tag traitor">蔡京</span></td><td>六贼之首，祸国殃民</td></tr>
+                    <tr><td><span class="tag king">宋高宗</span></td><td>君臣</td><td><span class="tag general">岳飞</span></td><td>精忠报国，冤死风波亭</td></tr>
+                    <tr><td><span class="tag general">岳飞</span></td><td>政敌</td><td><span class="tag traitor">秦桧</span></td><td>以莫须有罪名陷害岳飞</td></tr>
+                    <tr><td><span class="tag general">韩世忠</span></td><td>夫妻</td><td><span class="tag lady">梁红玉</span></td><td>擂鼓战金山</td></tr>
+                    <tr><td><span class="tag king">宋宁宗</span></td><td>君臣</td><td><span class="tag traitor">韩侂胄</span></td><td>权臣，主导开禧北伐</td></tr>
+                    <tr><td><span class="tag king">宋理宗</span></td><td>君臣</td><td><span class="tag traitor">史弥远</span></td><td>废立皇帝，专权26年</td></tr>
+                    <tr><td><span class="tag king">宋理宗</span></td><td>君臣</td><td><span class="tag traitor">贾似道</span></td><td>误国奸相，隐瞒军情</td></tr>
+                    <tr><td><span class="tag king">宋度宗</span></td><td>君臣</td><td><span class="tag traitor">贾似道</span></td><td>师臣，独揽大权</td></tr>
+                    <tr><td><span class="tag general">文天祥</span></td><td>同僚</td><td><span class="tag general">陆秀夫</span></td><td>南宋末年忠臣</td></tr>
+                    <tr><td><span class="tag general">陆秀夫</span></td><td>同僚</td><td><span class="tag general">张世杰</span></td><td>厓山海战殉国</td></tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- 对敌关系 -->
+        <div class="relation-group">
+            <h3>⚔️ 宋与周边政权关系</h3>
+            <table class="relation-table">
+                <thead>
+                    <tr><th>宋朝</th><th>关系</th><th>对方</th><th>关键事件</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>北宋</td><td>战争→和平</td><td>辽（契丹）</td><td>澶渊之盟（1004）</td></tr>
+                    <tr><td>北宋</td><td>战争→灭亡</td><td>西夏</td><td>三川口、好水川、定川寨之战</td></tr>
+                    <tr><td>北宋</td><td>联盟→被灭</td><td>金（女真）</td><td>海上之盟→靖康之变</td></tr>
+                    <tr><td>南宋</td><td>战争→和平</td><td>金</td><td>绍兴和议、隆兴和议、嘉定和议</td></tr>
+                    <tr><td>南宋</td><td>联盟→被灭</td><td>蒙古/元</td><td>联合灭金→襄阳之战→厓山海战</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    
+    <footer>
+        <p>宋史演义知识库 (Songshi-KB) · 基于蔡东藩《宋史演义》构建 · 采用 CC BY-NC-SA 4.0 协议</p>
+    </footer>
+</body>
+</html>

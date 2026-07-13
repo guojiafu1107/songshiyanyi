@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时间线 - 宋史演义知识库</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <h1><a href="index.html">宋史演义 · 知识库</a></h1>
+            <nav>
+                <a href="index.html">首页</a>
+                <a href="timeline.html">时间线</a>
+                <a href="entities.html">实体索引</a>
+                <a href="chapters.html">章节目录</a>
+                <a href="map.html">关系图谱</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="chapter-header">
+            <h2>⏳ 两宋三百年大事时间线</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+                从公元927年赵匡胤出生到1279年厓山海战，共44个关键历史节点
+            </p>
+            <div class="toolbar">
+                <button class="btn" onclick="filterTimeline('all')">全部</button>
+                <button class="btn" onclick="filterTimeline('military')">军事</button>
+                <button class="btn" onclick="filterTimeline('politics')">政治</button>
+                <button class="btn" onclick="filterTimeline('founding')">建国/灭亡</button>
+                <button class="btn" onclick="filterTimeline('reform')">变法</button>
+                <button class="btn" onclick="filterTimeline('treaty')">和约</button>
+            </div>
+        </div>
+        
+        <div class="timeline" id="timeline-container">
+            <!-- 由 JS 动态渲染 -->
+        </div>
+    </main>
+    
+    <footer>
+        <p>宋史演义知识库 (Songshi-KB) · 基于蔡东藩《宋史演义》构建 · 采用 CC BY-NC-SA 4.0 协议</p>
+    </footer>
+    
+    <script src="js/timeline.js"></script>
+    <script>
+        // 时间线筛选
+        let currentFilter = 'all';
+        
+        function filterTimeline(category) {
+            currentFilter = category;
+            const items = document.querySelectorAll('.timeline-item');
+            items.forEach(item => {
+                if (category === 'all') {
+                    item.style.display = 'flex';
+                } else {
+                    const content = item.querySelector('.event-date');
+                    if (content) {
+                        const text = content.textContent;
+                        const categoryLabels = {
+                            'military': '军事',
+                            'politics': '政治',
+                            'founding': ['建国', '灭亡', '诞生'],
+                            'reform': '变法',
+                            'treaty': '和约',
+                            'rebellion': '起义',
+                            'tragedy': '悲剧',
+                            'fall': '灭亡',
+                            'birth': '诞生',
+                        };
+                        const labels = categoryLabels[category];
+                        if (Array.isArray(labels)) {
+                            const match = labels.some(l => text.includes(l));
+                            item.style.display = match ? 'flex' : 'none';
+                        } else {
+                            item.style.display = text.includes(labels) ? 'flex' : 'none';
+                        }
+                    }
+                }
+            });
+            
+            // 更新按钮样式
+            document.querySelectorAll('.toolbar .btn').forEach(btn => {
+                btn.style.background = '';
+            });
+        }
+    </script>
+</body>
+</html>
